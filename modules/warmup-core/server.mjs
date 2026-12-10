@@ -170,8 +170,8 @@ const DEFAULT_ECOSYSTEM_BRANDING = {
     instagramUrl: "https://instagram.com/2dlcompany.oficial",
   },
   support: {
-    whatsappNumber: "5531989131980",
-    whatsappBaseUrl: "https://wa.me/5531989131980",
+    whatsappNumber: "5511960029603",
+    whatsappBaseUrl: "https://wa.me/5511960029603",
     defaultIntent: "Preciso de ajuda",
   },
 };
